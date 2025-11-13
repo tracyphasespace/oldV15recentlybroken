@@ -1,0 +1,17 @@
+{
+  "figure": "figure_residuals.pdf",
+  "created": "2025-11-08T16:59:30.557489",
+  "software": {
+    "numpy": "2.3.2",
+    "matplotlib": "3.10.5"
+  },
+  "stage3_dir": "../results/v15_production/stage3",
+  "n_sne": 4831,
+  "residual_mean": -21.43835549575657,
+  "residual_std": 1.89293658476603,
+  "residual_median": -21.3102,
+  "anderson_darling_stat": 15.868573206451401,
+  "ks_p_value": 0.0,
+  "nuisance_parameter": "\u03bc_obs (mag)",
+  "git_sha": "4639f37dc3f87013923f3b6de8c50871d62cfd3a"
+}
